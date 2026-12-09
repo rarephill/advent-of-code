@@ -1,9 +1,7 @@
 use std::collections::HashMap;
 use std::fs::read_to_string;
-use std::ops::Add;
 
 const INPUT_FILE_NAME: &str = "/input.txt";
-const SAMPLE_FILE_NAME: &str = "/sample.txt";
 
 fn main() {
     let path = format!("{}{}", env!("CARGO_MANIFEST_DIR"), INPUT_FILE_NAME);
@@ -74,8 +72,9 @@ fn part2(input: &str) -> i64 {
 
 #[cfg(test)]
 mod tests {
-    use std::fmt::format;
     use super::*;
+
+    const SAMPLE_FILE_NAME: &str = "/sample.txt";
 
     #[test]
     fn test_part1_sample() {
